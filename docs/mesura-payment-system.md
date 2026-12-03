@@ -4,12 +4,14 @@ Mockups (design canvas): https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY
 
 This proposal covers where people pay in Mesura, the plans and prices, the rules behind them, and how the design maps onto the billing code that already sits, switched off, in the staging build. Every price is a proposal to review. Figures in the mockups are examples: "Coral Bay Resorts", 48 people.
 
+Revised on 3 December 2026 after a review of the first version. Section 9 lists what changed and why.
+
 ## 1. Summary
 
-- **Free stays generous.** Anyone who takes the survey gets their AI Readiness Score, band and comparison with their sector, free. An organisation can run its first round free and see its headline score once 5 people answer.
-- **People pay for depth.** The paid things are the full reports, repeat rounds and trends over time.
-- **Two buyers, two price styles.** Individuals pay small consumer prices with VAT included. Organisations pay per person, excluding VAT, per round (Diagnostic) or per year (Monitor).
-- **Ten touchpoints** (section 3): one on the pricing page, seven for the organisation buyer, two for individuals and one for invited participants.
+- **Free stays generous.** Anyone who takes the survey gets their AI Readiness Score, band and comparison with their sector, free. An organisation can run its first round free, for up to 100 people, and see its headline score once 5 people answer.
+- **Organisations pay for depth, by size band.** The paid things are the full organisation report, repeat rounds and trends over time. Prices are flat for each size band (up to 50, 100, 150, 250 or 500 people), so admins can invite everyone without watching the price rise with each invite. Monitor is yearly only.
+- **Individuals pay nothing in phase 1.** Their score and Personal AI Report are free, as a way in for their organisations. Paid individual plans wait for phase 2, and only if individual traffic justifies the extra VAT and consumer-law work.
+- **Two phases** (section 8). Phase 1 ships the screens that bring in organisation revenue: the pricing page, the locked organisation report, checkout, adding people, billing and the participant report. Phase 2 adds paying for later Diagnostic rounds, the trends upsell and, if justified, individual payments.
 
 ## 2. What the platform does today (staging, December 2026)
 
@@ -31,58 +33,68 @@ This proposal covers where people pay in Mesura, the plans and prices, the rules
 
 ## 3. Payment touchpoints
 
-| # | Where | Who | What happens | Mockup |
-|---|---|---|---|---|
-| 1 | Marketing site, Pricing | Everyone | Compare plans. "Start free", "Choose Monitor", "Talk to us". A cost estimator for organisations. | [Pricing](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-Pricing) |
-| 2 | Onboarding, after teams | Organisation buyer | "Choose how you'll measure": Free pilot (default), Diagnostic or Monitor, priced for their headcount. No card asked. | [OrgPlanStep](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgPlanStep) |
-| 3 | Dashboard, Organisation report | Organisation buyer | The headline score is free once 5 people answer. Everything else is locked, with an unlock bar, then checkout: plan, billing details, VAT number, card, SEPA or invoice. | [OrgReportLocked](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgReportLocked), [OrgCheckout](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgCheckout) |
-| 4 | Dashboard, People, Add people | Paying organisation | A seat top-up, prorated for the rest of the term, with graduated rates. Swapping a leaver for a new person is free. | [OrgAddPeople](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgAddPeople) |
-| 5 | Dashboard, Measurements | Diagnostic customer | Each new round is bought before it opens, with a countdown, and Monitor offered as the cheaper way to measure every quarter, with the paid round credited. | [OrgNextRound](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgNextRound) |
-| 6 | Dashboard, report, "Over time" | Diagnostic customer from round 2 | The headline change stays free. Trends, divergence and the Sector Baseline lead to a Monitor upgrade, with the paid round credited. | [OrgTrendsUpsell](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgTrendsUpsell) |
-| 7 | Dashboard, Billing | Owners and billing admins | Plan, renewal, payment method and invoices, plus the failed-payment state with a grace period. | [OrgBilling](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgBilling) |
-| 8 | App, Home (result) | Individual | The score, band and next band are free. The Personal AI Report is shown locked, with what is inside. | [IndivReport](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-IndivReport) |
-| 9 | App, checkout dialog | Individual | One report for €19, or Standing Score for €39 a year. Apple Pay, Google Pay or card, with the EU digital-content consent. | [IndivCheckout](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-IndivCheckout) |
-| 10 | App, Home (result) | Invited participant | The score is free. The report waits on the organisation: "Ask Coral Bay Resorts to unlock" (which feeds touchpoint 3) or "Buy it myself" for €19. | [ParticipantReport](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-ParticipantReport) |
+| # | Where | Who | What happens | Phase | Mockup |
+|---|---|---|---|---|---|
+| 1 | Marketing site, Pricing | Everyone | Compare plans by size band. "Start free", "Choose Monitor", "Talk to us". A price finder for organisations. Individuals see that their score and report are free. | 1 | [Pricing](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-Pricing) |
+| 2 | Onboarding | Organisation buyer | Dropped. Every organisation starts on the free pilot, and the plan is chosen at checkout (3). A plan picked on the pricing page arrives preselected there. | — | — |
+| 3 | Dashboard, Organisation report | Organisation buyer | The headline score is free once 5 people answer. Everything else is locked, with an unlock bar, then checkout: plan, billing details, VAT number, then card or SEPA Direct Debit, or a quote to pay later. | 1 | [OrgReportLocked](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgReportLocked), [OrgCheckout](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgCheckout) |
+| 4 | Dashboard, People, Add people | Paying organisation | Adding people past the size band moves the plan up a band, charged as the difference for the rest of the term. A join link stops at the band's limit. Swapping a leaver for a new person is free. | 1 | [OrgAddPeople](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgAddPeople) |
+| 5 | Dashboard, Measurements | Diagnostic customer | Each new round is bought before it opens, with a countdown, and Monitor offered as the cheaper way to measure every quarter, with the paid round credited. | 2 | [OrgNextRound](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgNextRound) |
+| 6 | Dashboard, report, "Over time" | Diagnostic customer from round 2 | The headline change stays free. Trends, divergence and the Sector Baseline lead to a Monitor upgrade whose year starts from round 2, with that round credited. | 2 | [OrgTrendsUpsell](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgTrendsUpsell) |
+| 7 | Dashboard, Billing | Owners and billing admins | Plan and band, renewal, payment method and invoices, plus the failed-payment state with a grace period. | 1 | [OrgBilling](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgBilling) |
+| 8 | App, Home (result) | Individual | Free in phase 1. If individual payments come in phase 2: the score, band and next band stay free and the Personal AI Report is shown locked. | 2, if justified | [IndivReport](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-IndivReport) |
+| 9 | App, checkout dialog | Individual | Phase 2, if justified: one report for €19, or Standing Score for €39 a year, with the EU digital-content consent. | 2, if justified | [IndivCheckout](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-IndivCheckout) |
+| 10 | App, Home (result) | Invited participant | The score is free. The report waits on the organisation: "Ask Coral Bay Resorts to unlock", which feeds touchpoint 3. Participants can't buy it themselves. | 1 | [ParticipantReport](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-ParticipantReport) |
 
 The map of all three journeys is on the canvas: [Main](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-Main).
 
 ## 4. Plans and prices
 
+### Organisations (by size band, excluding VAT)
+
+| Plan | Price | Includes |
+|---|---|---|
+| Free pilot | €0, one round, up to 100 people | Everyone gets their own score; the headline organisation score once 5 people answer; the headline against the sector |
+| Diagnostic | From €750 a round (up to 50 people) | The full organisation report (six dimensions, teams, three priorities), a Personal AI Report for every participant, team snapshot, PDF export |
+| Monitor | From €1,800 a year (up to 50 people), yearly only | Everything in Diagnostic for up to four rounds a year, trends, team divergence, the quarterly Sector Baseline, an AI literacy record |
+| Enterprise and public sector | Custom, over 500 people or by tender | Purchase orders and invoicing on 30-day terms, e-invoicing if asked, SSO, DPA, sector and country reports |
+
+| Size band | Diagnostic, a round | Monitor, a year |
+|---|---|---|
+| Up to 50 people | €750 | €1,800 |
+| Up to 100 people | €1,300 | €3,200 |
+| Up to 150 people | €1,850 | €4,500 |
+| Up to 250 people | €2,900 | €6,900 |
+| Up to 500 people | €5,200 | €12,000 |
+| Over 500 people | Enterprise, custom | Enterprise, custom |
+
+- **The band is the number of people who can take part.** It covers everyone added to a round, co-admins included; the account owner is never counted. Within a band, inviting one more person costs nothing.
+- **Monitor or Diagnostic?** In every band, Monitor costs less than three Diagnostic rounds, so Monitor is cheaper from the third round in a year. Coral Bay's 48 people sit in the 50-person band: €750 a round, or €1,800 a year, so measuring every quarter costs €3,000 on Diagnostic and €1,800 on Monitor.
+- **The smallest band is the minimum order.** A 10-person company pays €750 for a Diagnostic round, enough to cover onboarding and support.
+- **Band prices stay under round numbers that trigger approvals.** The 150-person Monitor band is €4,500 a year. Per-person pricing put 150 people at €5,192, just over €5,000.
+- **Add-on: results debrief.** €1,500 for a 90-minute session with a Mesura analyst, including preparation and a review of the data.
+- **Discount.** 30% off Diagnostic and Monitor for registered charities and education providers.
+
 ### Individuals (VAT included)
 
-| Plan | Price | Includes |
+| Plan | Phase 1 | Phase 2, if justified |
 |---|---|---|
-| AI Readiness Score | Free | Score out of 100, band, comparison with sector and everyone on Mesura, strongest dimension and focus area |
-| Personal AI Report | €19, once per survey | All six dimensions and the answers behind them, three priorities, a 90-day learning plan, PDF and certificate |
-| Standing Score | €39 a year | A report after every survey (up to quarterly), progress over time, a verified score to share. €19 credited if a report was bought in the last 30 days |
-
-### Organisations (per person, excluding VAT)
-
-| Plan | Price | Includes |
-|---|---|---|
-| Free pilot | €0, one round | Everyone gets their own score; the headline organisation score once 5 people answer; the headline against the sector |
-| Diagnostic | €15 per person per round; €12 from the 50th person, €9 from the 250th; minimum 10 people | The full organisation report (six dimensions, teams, three priorities), a Personal AI Report for every participant, team snapshot, PDF export |
-| Monitor | €40 per person per year, or €4 per person a month on a 12-month term; €32 from the 50th person, €24 from the 250th | Everything in Diagnostic for up to four rounds a year, trends, team divergence, the quarterly Sector Baseline, an AI literacy record, add people any time |
-| Enterprise and public sector | Custom, from 1,000 people or by tender | Invoice and purchase order, SEPA or bank transfer, SSO, DPA, results debriefs, sector and country reports |
-
-- **Rates are graduated, not volume.** Each band's rate applies only to the people in that band, so adding the 50th person never makes the bill drop. Example: 60 people on Monitor cost 49 × €40 + 11 × €32 = €2,312 a year.
-- **Monitor or Diagnostic?** Diagnostic costs €15 a round and Monitor €40 a year, so Monitor is cheaper from the third round in a year. The estimator and the next-round screen both say so.
-- **Add-ons and discounts to decide on.**
-  - A results debrief with a Mesura analyst, from €650.
-  - 30% off for charities and education.
-  - A founding-customer offer for the launch quarter.
+| AI Readiness Score | Free | Free |
+| Personal AI Report | Free | €19, once per survey |
+| Standing Score | Not offered | €39 a year: a report after every survey, progress over time, a verified score to share. €19 credited if a report was bought in the last 30 days |
 
 ### Why these numbers
 
-- **Individuals.** The free score is the hook and costs little to serve. Gallup sells CliftonStrengths as one-off personal reports at two depths. €19 sits in impulse range for a single deeper report, and €39 a year rewards people who come back each quarter.
-- **Organisations.** Employee survey platforms such as Culture Amp sell per employee, per year, on annual contracts. Mesura is narrower, so it starts lower and lets a buyer pay for one round before committing to a year.
+- **Bands, not a price per person.** Mesura's results get better as more of the organisation takes part: teams need 5 answers to be shown, and every answer feeds the sector benchmarks. A price per invite pushes admins to invite only a few managers. A flat band price lets them invite everyone, and gives join links and QR codes a natural limit. Employee survey platforms such as Culture Amp also price by organisation size.
+- **The floor.** At €15 a person with a minimum of 10, the old smallest order was €150, less than the cost of onboarding one customer. The 50-person band sets the floor at €750 a round, or €1,800 a year.
+- **Individuals free for now.** One 48-person Monitor contract brings in as much as about 112 individual reports at €19, which is €16.10 each after Maltese VAT. Charging individuals means EU consumer-law work (the digital-content consent, and the withdrawal button required since 19 June 2026) and OSS VAT returns once cross-border sales to consumers pass €10,000 a year. A free report is a better way in for organisations until organisation revenue is steady.
 - **AI literacy.** Monitor's AI literacy record is a reason to keep measuring. Article 4 of the EU AI Act has applied since February 2025. The Commission's November 2025 Digital Omnibus proposes to soften it. So describe the record as evidence that supports compliance, never as compliance itself.
 
 ## 5. What is free and what is paid
 
 | Feature | Free pilot | Diagnostic | Monitor |
 |---|---|---|---|
-| Run a round, everyone sees their own score | Yes (one round) | Yes | Up to 4 a year |
+| Run a round, everyone sees their own score | One round, up to 100 people | Yes | Up to 4 a year |
 | Headline organisation score (5+ responses) | Yes | Yes | Yes |
 | Six dimensions, teams, three priorities | — | Yes | Yes |
 | Personal AI Report for every participant | — | Yes | Yes |
@@ -91,61 +103,93 @@ The map of all three journeys is on the canvas: [Main](https://claude.ai/artifac
 | Trends, divergence, Sector Baseline over time | — | — | Yes |
 | AI literacy record | — | — | Yes |
 
-Individuals: the score is always free. The report is €19 per survey, or included in Standing Score. Invited participants get their report free when their organisation is on Diagnostic or Monitor.
+Individuals: the score and, in phase 1, the Personal AI Report are free. Invited participants get their report free when their organisation is on Diagnostic or Monitor; during a free pilot they can ask the organisation to unlock it.
 
 ## 6. Billing rules
 
-- **Who counts.** A person is anyone added to a round, co-admins included; the owner is not counted, as the code does today. People removed before a round starts are not charged. Swapping a leaver for a new person costs nothing.
+- **Size bands.**
+  - The band covers everyone added to a round, co-admins included; the owner is not counted, as the code does today. People removed before a round starts don't count. Swapping a leaver for a new person costs nothing.
+  - Adding people past the band moves the plan up a band. On Monitor, the difference between the two yearly prices is charged now, prorated by month for the rest of the term. On Diagnostic, the round in progress moves up a band and the difference for that round is charged.
+  - A join link or QR code stops admitting people when the band is full. People who try to join after that are asked to wait, and the admin is told so they can move up a band.
+  - Moving down a band takes effect at the next renewal or round.
 - **Free pilot.**
+  - One round for up to 100 people. Larger organisations start with a paid plan or talk to us.
   - Answers are kept for 90 days after the round closes, and the report can be unlocked at any point in that time.
   - Unlocking after the round closes carries every answer over.
-  - Consider a cap on pilot size, for example 250 people, to limit abuse.
 - **Diagnostic rounds.**
   - Each round is paid before it opens; invitations go out once it is paid.
   - Reminders go out 7 days and 1 day before the round opens.
   - If a round is still unpaid on the day before it opens, it moves back a week and the buyer is told.
 - **Upgrades and credit.**
-  - Diagnostic to Monitor: the Monitor year starts from the last paid round, which counts as one of its four rounds, and that round's price comes off the first year. This applies when the upgrade happens before the next round opens. For example, Coral Bay switching after round 1 pays €1,920 − €720 = €1,200 + VAT, and rounds 2 to 4 are included.
-  - Personal AI Report to Standing Score within 30 days: the €19 is credited.
-- **Adding people mid-term.** Charged now, prorated by month for the rest of the term, at the graduated rate for each person's position.
+  - Diagnostic to Monitor: the Monitor year starts from the last paid round, which counts as one of its four rounds, and that round's price comes off the first year. This applies when the upgrade happens before the next round opens and within 90 days of the paid round closing. Only the last paid round is credited.
+  - For example, Coral Bay switching after round 1 pays €1,800 − €750 = €1,050 + VAT, and rounds 2 to 4 are included. Switching after round 2 also pays €1,050 + VAT, and the year starts from round 2, so rounds 3 to 5 are included.
 - **Renewals and failed payments.**
-  - Reminders go out 30 and 7 days before renewal.
+  - Monitor renews yearly. Reminders go out 30 and 7 days before renewal.
   - If a payment fails, Stripe retries it and the account has a 14-day grace period. During the grace period, owners see a banner and an "Unpaid" invoice.
   - After the grace period, new rounds pause and existing reports stay readable.
-- **Refunds and consumer law.**
-  - At checkout, individuals tick that they want the report straight away and accept losing the 14-day withdrawal right once it opens. EU rules for digital content require this.
-  - A participant who bought their own report is refunded if their organisation unlocks within 14 days.
-- **VAT.**
-  - Individuals: prices include VAT.
-  - Organisations: prices exclude VAT. Maltese businesses pay 18%. EU businesses outside Malta with a VAT number confirmed by VIES pay nothing under the reverse charge.
+  - A SEPA Direct Debit that fails after a report has unlocked is handled the same way.
 - **Payment methods.**
-  - Stripe Embedded Checkout (already integrated): card, Apple Pay, Google Pay and SEPA Direct Debit.
-  - Invoice with 30-day terms for yearly plans from €1,500.
-  - Purchase orders for Enterprise and public sector.
-  - A downloadable quote at checkout, for finance teams.
+  - Self-serve, through Stripe Embedded Checkout (already integrated): card, Apple Pay, Google Pay and SEPA Direct Debit. The report unlocks as soon as the payment is accepted.
+  - A quote, downloaded at checkout for finance teams, is paid later from Billing by card, SEPA Direct Debit or bank transfer. Nothing unlocks until the payment clears.
+  - Invoices on 30-day terms that unlock straight away are only for verified public bodies and institutions, or against a signed purchase order, and are set up by Mesura's team through "Talk to us". Self-serve checkout doesn't offer them, so a new account can't unlock reports against an invoice it never pays.
+  - Public bodies buy through the Enterprise and public sector route. Maltese public bodies must be able to receive e-invoices (EN 16931, through Peppol), but Malta's finance ministry says suppliers aren't required to send them yet. Decide whether to send them when the first public body buys.
+- **Participants and individuals.**
+  - During a free pilot, participants can only ask their organisation to unlock their report. They can't buy it themselves, so no refunds are needed when the organisation pays.
+  - Someone invited to an organisation's round gets their report through that organisation. The free individual report is for people who start for themselves, so it can't be used to get around an organisation's unlock.
+- **VAT.**
+  - Organisations: prices exclude VAT. Maltese businesses pay 18%. EU businesses outside Malta with a VAT number confirmed by VIES pay nothing under the reverse charge.
+  - Individuals (phase 2): prices include VAT at the buyer's country's rate.
+- **Consumer law (phase 2 only).** If individual payments come, checkout needs the digital-content consent (the buyer accepts losing the 14-day withdrawal right once the report opens) and, for Standing Score, the withdrawal button and an easy way to cancel.
 
 ## 7. Building it on the existing code
 
-- `personal_report`: set it live at €19, VAT included, one per survey.
-- `standing_score`: change the monthly price to €39 a year, yearly only.
-- `org_diagnostic`: €15, €12 and €9 graduated tiers per seat per round, with a minimum of 10 seats.
-- `org_monitor`: €40, €32 and €24 yearly tiers per seat, plus a monthly price of €4 per seat on a 12-month commitment.
-- Map the `free` and `unclaimed` tiers to the Free pilot, and keep the existing unlock logic: per round for Diagnostic, everything for Monitor.
-- Re-enable the `/pricing` route and add the onboarding plan step after Teams.
+- `org_diagnostic` and `org_monitor`: replace the per-seat prices with size-band prices. In Stripe, a volume-tiered price with a flat amount for each tier (up to 50, 100, 150, 250 and 500) does this while the subscription quantity stays the number of people. Stripe then prorates a move up a band.
+- `org_monitor`: yearly only; remove the monthly price.
+- `personal_report`: set to free for individuals in phase 1. Check that free mode applies only to people's own surveys, not to participants in an organisation's round. Leave `standing_score` off.
+- Map the `free` and `unclaimed` tiers to the Free pilot, add the 100-person limit, and keep the existing unlock logic: per round for Diagnostic, everything for Monitor.
+- Checkout: offer card, wallets and SEPA Direct Debit. Keep the `quote` endpoint for quotes paid later from Billing. Remove self-serve pay-by-invoice.
+- Re-enable the `/pricing` route. Don't add an onboarding plan step: the plan is chosen at checkout, preselected from the pricing page if one was picked there.
 - Show Billing to owners and billing admins from the first purchase.
 - Add these events:
   - a participant's "Ask to unlock" request, which notifies the organiser and shows a count on the organisation report;
+  - a full band, when someone tries to join through a link or QR code, which notifies the admin;
   - a reminder before the next round opens;
   - dunning emails for failed payments.
+- Onboarding changes from the review, outside billing: a "Try it yourself" preview (sample questions and the privacy brief) before adding people, and adding people by domain-locked join link and team QR code as well as by email list. The band limits in section 6 apply to all three.
 - One mismatch to settle first: the dashboard's existing feature map and this proposal put the team snapshot in different tiers. This proposal puts it in Diagnostic.
 
-## 8. Open questions
+## 8. Build phases
 
-1. Charge per person invited, as now, or per person who answers? Per invited person is simpler and matches the code. Per answer feels fairer to buyers.
-2. Should participants be able to buy their own report while their organisation is on the free pilot? It earns revenue and puts pressure on the buyer to unlock, but it can annoy them.
-3. How large can a free pilot be?
-4. Is the 20% premium for monthly Monitor right, or should Monitor be yearly only?
-5. Debrief add-on price, the launch offer, and the charity and education discount.
+- **Phase 1, ship now (organisation revenue):**
+  - Screens 1, 3a, 3b, 4, 7 and 10.
+  - Size bands, the 100-person pilot limit, yearly-only Monitor, card, SEPA and quotes at checkout.
+  - The participant report with "Ask to unlock" only. Individuals get their score and report free.
+- **Phase 2, after about 10 paying organisations:**
+  - Screens 5 and 6. No Diagnostic customer reaches a second round for 60 to 90 days, so they aren't needed sooner.
+  - Screens 8 and 9 only if individual traffic is strong enough to justify consumer VAT and consumer-law work.
+
+## 9. Decisions after review
+
+| Question | Decision | Why |
+|---|---|---|
+| Pay by invoice at checkout | Removed from self-serve. Quotes unlock once paid; instant 30-day invoicing only for verified institutions or a signed purchase order, through the team | A new account could unlock every report and never pay the invoice |
+| Price per person | Replaced by size bands, with €750 a round and €1,800 a year as the smallest | Ends the €150 floor and the price per invite, which pushed admins to invite fewer people; keeps the 150-person Monitor band under €5,000 |
+| Charge per invited person or per answer | Per size band, which counts everyone who can take part | Bills stay predictable, and weak reminders don't cut the price |
+| Participants buying during a pilot | No; "Ask to unlock" only | Asking staff to pay while their employer trials Mesura can look like going behind the buyer's back, and it needed refunds |
+| Free pilot size | Up to 100 people | Stops a large organisation running a full benchmark free |
+| Monthly Monitor | Removed; yearly only | Twelve chances for a card to fail, with no real flexibility for the buyer |
+| Individual payments | Deferred to phase 2, if justified; score and report free meanwhile | Little revenue against consumer-law and OSS VAT work |
+| Onboarding plan step (screen 2) | Dropped; the plan is chosen at checkout | It asked admins to choose a plan after loading their staff, before they understood the survey |
+| Debrief add-on | €1,500 | €650 didn't cover an analyst's preparation, data review and the session |
+| Charity and education discount | 30% off | A goodwill wedge into Maltese and EU education and NGOs |
+| Credit on upgrade to Monitor | The last paid round only, before the next round opens and within 90 days of it closing | Crediting more rounds would make staying on Diagnostic risk-free |
+
+## 10. Open questions
+
+1. **Band edges.** A 51-person organisation pays the 100-person price. Add an "up to 75" band, let a round go a few people over its band, or keep five bands?
+2. **Micro businesses.** Is €750 a round right for a 10-person company, or should there be an "up to 25" band?
+3. **Launch offer.** Is there a founding-customer offer for the launch quarter, and what is it?
+4. **E-invoicing.** Send Peppol e-invoices to public bodies through a provider from the first public customer, or only when asked?
 
 ## Sources
 
@@ -162,3 +206,9 @@ Individuals: the score is always free. The report is €19 per survey, or includ
   - https://www.ropesgray.com/en/insights/viewpoints/102kbn5/five-takeaways-from-the-eu-commissions-ai-literacy-qas
   - https://secureprivacy.ai/blog/eu-ai-act-article-4-ai-literacy-what-sufficient-means-before-the-2026-deadline
   - https://iapp.org/news/a/eu-ai-act-literacy-changes-may-complicate-more-than-simplify-compliance
+- E-invoicing for Maltese public bodies:
+  - https://finance.gov.mt/resources/einvoicing/
+  - https://ecosio.com/en/compliance/malta/e-invoicing/
+- EU withdrawal button (Directive 2023/2673, from 19 June 2026):
+  - https://www.hoganlovells.com/en/publications/eu-consumer-protection-law-update-new-mandatory-withdrawal-button-what-online-traders-need-to-know
+  - https://www.iubenda.com/en/blog/online-withdrawal-function-eu-directive-2023-2673/
