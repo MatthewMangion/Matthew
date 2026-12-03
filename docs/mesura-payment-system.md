@@ -37,7 +37,7 @@ This proposal covers where people pay in Mesura, the plans and prices, the rules
 | 2 | Onboarding, after teams | Organisation buyer | "Choose how you'll measure": Free pilot (default), Diagnostic or Monitor, priced for their headcount. No card asked. | [OrgPlanStep](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgPlanStep) |
 | 3 | Dashboard, Organisation report | Organisation buyer | The headline score is free once 5 people answer. Everything else is locked, with an unlock bar, then checkout: plan, billing details, VAT number, card, SEPA or invoice. | [OrgReportLocked](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgReportLocked), [OrgCheckout](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgCheckout) |
 | 4 | Dashboard, People, Add people | Paying organisation | A seat top-up, prorated for the rest of the term, with graduated rates. Swapping a leaver for a new person is free. | [OrgAddPeople](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgAddPeople) |
-| 5 | Dashboard, Measurements | Diagnostic customer | Each new round is bought before it opens, with a countdown, and Monitor offered as the cheaper way to measure every quarter. | [OrgNextRound](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgNextRound) |
+| 5 | Dashboard, Measurements | Diagnostic customer | Each new round is bought before it opens, with a countdown, and Monitor offered as the cheaper way to measure every quarter, with the paid round credited. | [OrgNextRound](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgNextRound) |
 | 6 | Dashboard, report, "Over time" | Diagnostic customer from round 2 | The headline change stays free. Trends, divergence and the Sector Baseline lead to a Monitor upgrade, with the paid round credited. | [OrgTrendsUpsell](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgTrendsUpsell) |
 | 7 | Dashboard, Billing | Owners and billing admins | Plan, renewal, payment method and invoices, plus the failed-payment state with a grace period. | [OrgBilling](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgBilling) |
 | 8 | App, Home (result) | Individual | The score, band and next band are free. The Personal AI Report is shown locked, with what is inside. | [IndivReport](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-IndivReport) |
@@ -105,7 +105,7 @@ Individuals: the score is always free. The report is €19 per survey, or includ
   - Reminders go out 7 days and 1 day before the round opens.
   - If a round is still unpaid on the day before it opens, it moves back a week and the buyer is told.
 - **Upgrades and credit.**
-  - Diagnostic to Monitor: the round already paid is credited against the first year, if the upgrade happens before the next round opens.
+  - Diagnostic to Monitor: the Monitor year starts from the last paid round, which counts as one of its four rounds, and that round's price comes off the first year. This applies when the upgrade happens before the next round opens. For example, Coral Bay switching after round 1 pays €1,920 − €720 = €1,200 + VAT, and rounds 2 to 4 are included.
   - Personal AI Report to Standing Score within 30 days: the €19 is credited.
 - **Adding people mid-term.** Charged now, prorated by month for the rest of the term, at the graduated rate for each person's position.
 - **Renewals and failed payments.**
