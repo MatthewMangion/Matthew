@@ -4,12 +4,13 @@ Mockups (design canvas): https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY
 
 This proposal covers where people pay in Mesura, the plans and prices, the rules behind them, and how the design maps onto the billing code that already sits, switched off, in the staging build. Every price is a proposal to review. Figures in the mockups are examples: "Coral Bay Resorts", 48 people.
 
-Revised on 3 December 2026 after a review of the first version. Section 9 lists what changed and why.
+Revised on 3 December 2026 after a review of the first version, and on 4 December 2026 after a second review. Section 9 lists what changed and why.
 
 ## 1. Summary
 
 - **Free stays generous.** Anyone who takes the survey gets their AI Readiness Score, band and comparison with their sector, free. An organisation can run its first round free, for up to 100 people, and see its headline score once 5 people answer.
-- **Organisations pay for depth, by size band.** The paid things are the full organisation report, repeat rounds and trends over time. Prices are flat for each size band (up to 50, 100, 150, 250 or 500 people), so admins can invite everyone without watching the price rise with each invite. Monitor is yearly only.
+- **Organisations pay for depth, by size band.** The paid things are the full organisation report, repeat rounds and trends over time. Prices are flat for each size band (up to 50, 100, 150, 250 or 500 people, each with 10% spare room), so admins can invite everyone without watching the price rise with each invite. Monitor is yearly only.
+- **Reports unlock only on payments that are hard to reverse.** Card and wallet payments unlock at once, and a quote paid by bank transfer unlocks when the money arrives. Direct debit, which the payer's bank refunds on request for 8 weeks, is only for renewals and upgrades once an organisation has paid once.
 - **Individuals pay nothing in phase 1.** Their score and Personal AI Report are free, as a way in for their organisations. Paid individual plans wait for phase 2, and only if individual traffic justifies the extra VAT and consumer-law work.
 - **Two phases** (section 8). Phase 1 ships the screens that bring in organisation revenue: the pricing page, the locked organisation report, checkout, adding people, billing and the participant report. Phase 2 adds paying for later Diagnostic rounds, the trends upsell and, if justified, individual payments.
 
@@ -37,8 +38,8 @@ Revised on 3 December 2026 after a review of the first version. Section 9 lists 
 |---|---|---|---|---|---|
 | 1 | Marketing site, Pricing | Everyone | Compare plans by size band. "Start free", "Choose Monitor", "Talk to us". A price finder for organisations. Individuals see that their score and report are free. | 1 | [Pricing](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-Pricing) |
 | 2 | Onboarding | Organisation buyer | Dropped. Every organisation starts on the free pilot, and the plan is chosen at checkout (3). A plan picked on the pricing page arrives preselected there. | — | — |
-| 3 | Dashboard, Organisation report | Organisation buyer | The headline score is free once 5 people answer. Everything else is locked, with an unlock bar, then checkout: plan, billing details, VAT number, then card or SEPA Direct Debit, or a quote to pay later. | 1 | [OrgReportLocked](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgReportLocked), [OrgCheckout](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgCheckout) |
-| 4 | Dashboard, People, Add people | Paying organisation | Adding people past the size band moves the plan up a band, charged as the difference for the rest of the term. A join link stops at the band's limit. Swapping a leaver for a new person is free. | 1 | [OrgAddPeople](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgAddPeople) |
+| 3 | Dashboard, Organisation report | Organisation buyer | The headline score is free once 5 people answer, with a one-page summary PDF to pass to whoever approves the spend. Everything else is locked, with an unlock bar, then checkout: plan, billing details, VAT number, then card or wallet, or a quote paid by bank transfer. | 1 | [OrgReportLocked](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgReportLocked), [OrgCheckout](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgCheckout) |
+| 4 | Dashboard, People, Add people | Paying organisation | Adding people past the band and its 10% spare room moves the plan up a band, charged as the difference for the rest of the term. A join link stops when the spare room is used up. Swapping a leaver for a new person is free. | 1 | [OrgAddPeople](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgAddPeople) |
 | 5 | Dashboard, Measurements | Diagnostic customer | Each new round is bought before it opens, with a countdown, and Monitor offered as the cheaper way to measure every quarter, with the paid round credited. | 2 | [OrgNextRound](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgNextRound) |
 | 6 | Dashboard, report, "Over time" | Diagnostic customer from round 2 | The headline change stays free. Trends, divergence and the Sector Baseline lead to a Monitor upgrade whose year starts from round 2, with that round credited. | 2 | [OrgTrendsUpsell](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgTrendsUpsell) |
 | 7 | Dashboard, Billing | Owners and billing admins | Plan and band, renewal, payment method and invoices, plus the failed-payment state with a grace period. | 1 | [OrgBilling](https://claude.ai/artifact/3epCpqHrJ1aamYWVDLrhQY#artboard-OrgBilling) |
@@ -65,13 +66,14 @@ The map of all three journeys is on the canvas: [Main](https://claude.ai/artifac
 | Up to 100 people | €1,300 | €3,200 |
 | Up to 150 people | €1,850 | €4,500 |
 | Up to 250 people | €2,900 | €6,900 |
-| Up to 500 people | €5,200 | €12,000 |
+| Up to 500 people | €4,900 | €12,000 |
 | Over 500 people | Enterprise, custom | Enterprise, custom |
 
-- **The band is the number of people who can take part.** It covers everyone added to a round, co-admins included; the account owner is never counted. Within a band, inviting one more person costs nothing.
+- **The band is the number of people who can take part.** It covers everyone added to a round, co-admins included; the account owner is never counted. Every band has 10% spare room, so up to 50 covers 55 people and up to 500 covers 550. Within that, inviting one more person costs nothing.
 - **Monitor or Diagnostic?** In every band, Monitor costs less than three Diagnostic rounds, so Monitor is cheaper from the third round in a year. Coral Bay's 48 people sit in the 50-person band: €750 a round, or €1,800 a year, so measuring every quarter costs €3,000 on Diagnostic and €1,800 on Monitor.
 - **The smallest band is the minimum order.** A 10-person company pays €750 for a Diagnostic round, enough to cover onboarding and support.
-- **Band prices stay under round numbers that trigger approvals.** The 150-person Monitor band is €4,500 a year. Per-person pricing put 150 people at €5,192, just over €5,000.
+- **Band prices stay under round numbers that trigger approvals.** The 150-person Monitor band is €4,500 a year and a 500-person Diagnostic round is €4,900, both under €5,000, a common sign-off limit. Per-person pricing put 150 people at €5,192. Whether €5,000 is also the limit for a Maltese public body to buy without a tender isn't confirmed (see the open questions).
+- **Moving up a band is a big step.** The steepest are 50 to 100 people (+73% on Diagnostic, +78% on Monitor) and 250 to 500 (+69% and +74%). The spare room means an organisation of 52 doesn't pay for 100, but real growth still does: Coral Bay's 12 extra people cost €1,166.67 for the 10 months left, and buy room for 50 more.
 - **Add-on: results debrief.** €1,500 for a 90-minute session with a Mesura analyst, including preparation and a review of the data.
 - **Discount.** 30% off Diagnostic and Monitor for registered charities and education providers.
 
@@ -109,8 +111,9 @@ Individuals: the score and, in phase 1, the Personal AI Report are free. Invited
 
 - **Size bands.**
   - The band covers everyone added to a round, co-admins included; the owner is not counted, as the code does today. People removed before a round starts don't count. Swapping a leaver for a new person costs nothing.
-  - Adding people past the band moves the plan up a band. On Monitor, the difference between the two yearly prices is charged now, prorated by month for the rest of the term. On Diagnostic, the round in progress moves up a band and the difference for that round is charged.
-  - A join link or QR code stops admitting people when the band is full. People who try to join after that are asked to wait, and the admin is told so they can move up a band.
+  - Every band has 10% spare room: up to 50 covers 55 people, 100 covers 110, 150 covers 165, 250 covers 275 and 500 covers 550. The room is permanent, not a grace period, so an organisation of 53 renews on the 50-person band. The free pilot's 100-person limit has no spare room.
+  - Adding people past the band and its spare room moves the plan up a band. On Monitor, the difference between the two yearly prices is charged now, prorated by month for the rest of the term. On Diagnostic, the round in progress moves up a band and the difference for that round is charged.
+  - The admin is told when the organisation starts using its spare room. A join link or QR code stops admitting people when the spare room is used up; people who try to join after that are asked to wait, and the admin is told so they can move up a band.
   - Moving down a band takes effect at the next renewal or round.
 - **Free pilot.**
   - One round for up to 100 people. Larger organisations start with a paid plan or talk to us.
@@ -127,10 +130,11 @@ Individuals: the score and, in phase 1, the Personal AI Report are free. Invited
   - Monitor renews yearly. Reminders go out 30 and 7 days before renewal.
   - If a payment fails, Stripe retries it and the account has a 14-day grace period. During the grace period, owners see a banner and an "Unpaid" invoice.
   - After the grace period, new rounds pause and existing reports stay readable.
-  - A SEPA Direct Debit that fails after a report has unlocked is handled the same way.
+  - A direct debit that fails, or that the payer's bank refunds within the 8 weeks SEPA allows, is handled the same way.
 - **Payment methods.**
-  - Self-serve, through Stripe Embedded Checkout (already integrated): card, Apple Pay, Google Pay and SEPA Direct Debit. The report unlocks as soon as the payment is accepted.
-  - A quote, downloaded at checkout for finance teams, is paid later from Billing by card, SEPA Direct Debit or bank transfer. Nothing unlocks until the payment clears.
+  - Self-serve, through Stripe Embedded Checkout (already integrated): card, Apple Pay and Google Pay. The report unlocks as soon as the payment is accepted.
+  - A quote, downloaded at checkout for finance teams, is paid later from Billing by card or bank transfer. Nothing unlocks until the payment arrives.
+  - SEPA Direct Debit isn't offered for a first payment. Stripe takes at least 6 business days to confirm one, and for 8 weeks after, the payer's bank refunds it on request with no reason and no appeal. An unlock paid that way could be reversed after the report was downloaded, even if it only unlocked once the payment cleared. After a first payment by card or bank transfer, owners can move renewals and band upgrades to direct debit in Billing.
   - Invoices on 30-day terms that unlock straight away are only for verified public bodies and institutions, or against a signed purchase order, and are set up by Mesura's team through "Talk to us". Self-serve checkout doesn't offer them, so a new account can't unlock reports against an invoice it never pays.
   - Public bodies buy through the Enterprise and public sector route. Maltese public bodies must be able to receive e-invoices (EN 16931, through Peppol), but Malta's finance ministry says suppliers aren't required to send them yet. Decide whether to send them when the first public body buys.
 - **Participants and individuals.**
@@ -143,16 +147,17 @@ Individuals: the score and, in phase 1, the Personal AI Report are free. Invited
 
 ## 7. Building it on the existing code
 
-- `org_diagnostic` and `org_monitor`: replace the per-seat prices with size-band prices. In Stripe, a volume-tiered price with a flat amount for each tier (up to 50, 100, 150, 250 and 500) does this while the subscription quantity stays the number of people. Stripe then prorates a move up a band.
+- `org_diagnostic` and `org_monitor`: replace the per-seat prices with size-band prices. In Stripe, a volume-tiered price with a flat amount for each tier does this while the subscription quantity stays the number of people. Set the tier limits to 55, 110, 165, 275 and 550, which builds in the spare room. Stripe then prorates a move up a band.
 - `org_monitor`: yearly only; remove the monthly price.
 - `personal_report`: set to free for individuals in phase 1. Check that free mode applies only to people's own surveys, not to participants in an organisation's round. Leave `standing_score` off.
 - Map the `free` and `unclaimed` tiers to the Free pilot, add the 100-person limit, and keep the existing unlock logic: per round for Diagnostic, everything for Monitor.
-- Checkout: offer card, wallets and SEPA Direct Debit. Keep the `quote` endpoint for quotes paid later from Billing. Remove self-serve pay-by-invoice.
+- Checkout: offer card and wallets only. Keep the `quote` endpoint for quotes paid later from Billing by card or bank transfer. Offer SEPA Direct Debit (`setup-intent`, `payment-method`) in Billing only once a first payment has succeeded. Remove self-serve pay-by-invoice.
+- The locked report's "Download summary": a one-page PDF with the headline score, the sector comparison and the price to unlock for the organisation's size. The full PDF export stays locked until the report is paid for.
 - Re-enable the `/pricing` route. Don't add an onboarding plan step: the plan is chosen at checkout, preselected from the pricing page if one was picked there.
 - Show Billing to owners and billing admins from the first purchase.
 - Add these events:
   - a participant's "Ask to unlock" request, which notifies the organiser and shows a count on the organisation report;
-  - a full band, when someone tries to join through a link or QR code, which notifies the admin;
+  - an organisation starting to use its spare room, and running out of it when someone tries to join through a link or QR code, both of which notify the admin;
   - a reminder before the next round opens;
   - dunning emails for failed payments.
 - Onboarding changes from the review, outside billing: a "Try it yourself" preview (sample questions and the privacy brief) before adding people, and adding people by domain-locked join link and team QR code as well as by email list. The band limits in section 6 apply to all three.
@@ -162,13 +167,13 @@ Individuals: the score and, in phase 1, the Personal AI Report are free. Invited
 
 - **Phase 1, ship now (organisation revenue):**
   - Screens 1, 3a, 3b, 4, 7 and 10.
-  - Size bands, the 100-person pilot limit, yearly-only Monitor, card, SEPA and quotes at checkout.
+  - Size bands with spare room, the 100-person pilot limit, yearly-only Monitor, card, wallets and quotes at checkout, and direct debit in Billing after a first payment.
   - The participant report with "Ask to unlock" only. Individuals get their score and report free.
 - **Phase 2, after about 10 paying organisations:**
   - Screens 5 and 6. No Diagnostic customer reaches a second round for 60 to 90 days, so they aren't needed sooner.
   - Screens 8 and 9 only if individual traffic is strong enough to justify consumer VAT and consumer-law work.
 
-## 9. Decisions after review
+## 9. Decisions after the reviews
 
 | Question | Decision | Why |
 |---|---|---|
@@ -184,12 +189,22 @@ Individuals: the score and, in phase 1, the Personal AI Report are free. Invited
 | Charity and education discount | 30% off | A goodwill wedge into Maltese and EU education and NGOs |
 | Credit on upgrade to Monitor | The last paid round only, before the next round opens and within 90 days of it closing | Crediting more rounds would make staying on Diagnostic risk-free |
 
+After the second review:
+
+| Question | Decision | Why |
+|---|---|---|
+| SEPA Direct Debit at checkout | Not for a first payment; offered in Billing for renewals and band upgrades after one payment has succeeded | It takes at least 6 business days to confirm and can be refunded for any reason for 8 weeks, so an unlock paid by it can be reversed after the report is downloaded. Waiting for it to clear doesn't remove the refund |
+| Band edges | Every band has 10% spare room, permanently | An organisation of 52 no longer pays the 100-person price; real growth still moves it up a band |
+| Up to 500 people, Diagnostic | €4,900 a round, down from €5,200 | Under €5,000, a common sign-off limit. Monitor stays cheaper from the third round: 3 × €4,900 = €14,700 against €12,000 |
+| Download on the locked report | A one-page summary: the headline score and the price to unlock | Gives the buyer something to forward to whoever approves the spend, without giving the report away |
+
 ## 10. Open questions
 
-1. **Band edges.** A 51-person organisation pays the 100-person price. Add an "up to 75" band, let a round go a few people over its band, or keep five bands?
+1. **Band jumps.** The spare room covers organisations just over a band, but real growth still costs a lot at the 50 to 100 and 250 to 500 steps. Add "up to 75" and "up to 350" bands if buyers push back there?
 2. **Micro businesses.** Is €750 a round right for a 10-person company, or should there be an "up to 25" band?
 3. **Launch offer.** Is there a founding-customer offer for the launch quarter, and what is it?
 4. **E-invoicing.** Send Peppol e-invoices to public bodies through a provider from the first public customer, or only when asked?
+5. **Public-sector limits.** Confirm how much a Maltese public body can spend without a tender before using €5,000 in sales. Sources disagree: a January 2026 submission quoting the procurement regulations (S.L. 601.03) gives €500 without ministerial approval, and Circular 2 of 2026 lowered the procurement thresholds for 2026 and 2027.
 
 ## Sources
 
@@ -206,6 +221,12 @@ Individuals: the score and, in phase 1, the Personal AI Report are free. Invited
   - https://www.ropesgray.com/en/insights/viewpoints/102kbn5/five-takeaways-from-the-eu-commissions-ai-literacy-qas
   - https://secureprivacy.ai/blog/eu-ai-act-article-4-ai-literacy-what-sufficient-means-before-the-2026-deadline
   - https://iapp.org/news/a/eu-ai-act-literacy-changes-may-complicate-more-than-simplify-compliance
+- SEPA Direct Debit timing and refunds:
+  - https://docs.stripe.com/payments/sepa-debit
+  - https://support.stripe.com/questions/sepa-direct-debit-payment-disputes
+- Maltese procurement limits:
+  - https://www.daphne.foundation/documents/submissions/eu-public-procurement-directive-malta-january-2026.pdf
+  - https://webiis10.mondaq.com/government-contracts-procurement-ppp/1731994/department-of-contracts-announces-lowered-procurement-thresholds-circular-2-of-2026
 - E-invoicing for Maltese public bodies:
   - https://finance.gov.mt/resources/einvoicing/
   - https://ecosio.com/en/compliance/malta/e-invoicing/
